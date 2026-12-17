@@ -41,12 +41,6 @@
 | Spring Boot | Practical project structure, starters, middleware, and service integration |
 | Open Source | Learning in public and improving through real code |
 
-## Featured Projects
-
-| Project | Description | Stack |
-| --- | --- | --- |
-| [Itinerary Planning System](https://github.com/drive888/itinerary-microservice-and-rate-limit-starter) | Itinerary planning microservices system and Redis rate limit Spring Boot starter. | Java / Spring Boot / Redis |
-
 ## Contact
 
 <p>
